@@ -2,7 +2,7 @@
 Serialization is the process of writing your game's state into a file for it to later be deserialized again.  
 This is essential to any game that the player progresses through in multiple runs rather than a single session.
 
-Kopfkino has two builtin ways of writing and reading such saves. Both use [sanjo](https://www.github.com/sanj0/sanjo) for their format.
+Kopfkino has a builtin, annotation-driven way using [sanjo](https://www.github.com/sanj0/sanjo) as its format.
 
 ## Imports
 All imports used for serialization and deserialization are within the `de.sanj0.kopfkino.serialization`
