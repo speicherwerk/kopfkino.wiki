@@ -6,5 +6,5 @@ Visit the following pages:
 
 ## Advanced
 
-- [Serialization](Serialization.md)
+- [Serialization](https://github.com/sanj0/kopfkino/wiki/Serialization)
 ## Misc
