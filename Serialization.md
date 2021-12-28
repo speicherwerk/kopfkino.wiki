@@ -5,7 +5,7 @@ This is essential to any game that the player progresses through in multiple run
 Kopfkino has two builtin ways of writing and reading such saves. Both use [sanjo](https://www.github.com/sanj0/sanjo) for their format.
 
 ## Imports
-All imports used for serialization and deserialization are within the `de.sanj0.kopfkino.serialization`
+All imports used for serialization and deserialization are within the `de.sanj0.kopfkino.serialization` package.
 
 ## Static field serialization
 Public static fields can easily be serialized and deserialized using annotations.
