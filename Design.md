@@ -19,20 +19,20 @@ Kopfkino has three threads running at any time, as listed below.
      2. call `Entity#renderBefore`
      3. call `Entity#renderer#render`
      4. For every `EntityComponent`, follow these steps, in order:
-      1. call `EntityComponent#renderAfter`
-      2. call `EntityComponent#updateAfter`
+         1. call `EntityComponent#renderAfter`
+         2. call `EntityComponent#updateAfter`
      5. call `Entity#renderAfter`
      6. call `Entity#updateAfter`
 2. The `FixedUpdateLoop`: Updates the current `Scene` at an independent, fixed rate
     1. For every `Entity`, follow these steps in order:
-     1. call `Entity#fixedUpdate`
-     2. For every `EntityComponent`, follow these steps in order:
-      1. call `EntityComponent#fixedUpdate`
+        1. call `Entity#fixedUpdate`
+        2. For every `EntityComponent`, follow these steps in order:
+            1. call `EntityComponent#fixedUpdate`
     2. call `World#update` for the current `Scene`'s physics simulation
 3. The `CollisionLoop`: Checks the current `Scene` for collisions
     1. For every `Entity` `a`, check if every other `Entity` `b` collides. If they do, follow these steps in order:
-     1. update `Entity#intersectingEntites` accordingly
-     2. update `Entity#blockedDirections` accordingly
-     3. call `collisionStart` of `a`, its `EntityComponents`, `b` and its `EntityComponent`, in order, if applicable
-     4. call `collision` of `a`, its `EntityComponents`, `b` and its `EntityComponent`, in order
+        1. update `Entity#intersectingEntites` accordingly
+        2. update `Entity#blockedDirections` accordingly
+        3. call `collisionStart` of `a`, its `EntityComponents`, `b` and its `EntityComponent`, in order, if applicable
+        4. call `collision` of `a`, its `EntityComponents`, `b` and its `EntityComponent`, in order
     2. If they don't collide, call `collisionEnd` of `a`, its `EntityComponents`, `b` and its `EntityComponent`, in order, if applicable
